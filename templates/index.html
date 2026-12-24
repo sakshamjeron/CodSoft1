@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ANYA - Your Little Chat Buddy</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <!-- HEADER -->
+        <div class="header">
+            <h1>💗 ANYA 💗</h1>
+            <p>Waku waku! Let's talk!</p>
+
+            <button
+                id="clear-chat"
+                class="clear-button"
+                onclick="clearChat()">
+                ↻ Clear Chat
+            </button>
+        </div>
+
+        <!-- MOOD DISPLAY -->
+        <div class="anya-mood" id="anya-mood">
+            <span id="mood-emoji">😆</span>
+            <span id="mood-text">Anya is excited to meet you!</span>
+        </div>
+
+        <!-- CHAT MESSAGES -->
+        <div class="chat-box" id="chat-box">
+
+            <div class="bot-message">
+                HEHE! Welcome! I'm Anya! 💗
+            </div>
+
+        </div>
+
+        <!-- MESSAGE INPUT -->
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="user-input"
+                placeholder="Talk to Anya..."
+                autocomplete="off"
+            >
+
+            <button onclick="sendMessage()">Send</button>
+
+        </div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            Made with ❤️ by Saksham Vishwakarma
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
